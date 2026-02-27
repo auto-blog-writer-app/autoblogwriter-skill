@@ -6,39 +6,18 @@ Standalone Codex/agent skill for the AutoBlogWriter CLI.
 
 - `SKILL.md` - skill instructions used by agents
 
-## Install via skills.sh
+## Agent Skill
 
-After this repo is pushed to GitHub, install with:
+If you're using agent workflows, see [SKILL.md](https://github.com/auto-blog-writer-app/autoblogwriter-skill) for the optimized command contract and usage guidance.
 
-```bash
-curl -fsSL https://skills.sh/install | bash -s -- \
-  --repo <owner>/autoblogwriter-skill \
-  --path SKILL.md
-```
-
-If your `skills.sh` variant expects a directory path, use:
+Install the hosted skill:
 
 ```bash
-curl -fsSL https://skills.sh/install | bash -s -- \
-  --repo <owner>/autoblogwriter-skill \
-  --path .
+npx skills add auto-blog-writer-app/autoblogwriter-skill
 ```
 
-## Install via Codex skill installer
+Example prompt:
 
-```bash
-python3 "$HOME/.codex/skills/.system/skill-installer/scripts/install-skill-from-github.py" \
-  --repo <owner>/autoblogwriter-skill \
-  --path .
+```text
+/skill generate 5 blogs using these keywords: saas onboarding, activation metrics, product adoption, churn reduction, user retention
 ```
-
-Then restart Codex.
-
-## Local test install
-
-```bash
-mkdir -p "$HOME/.codex/skills/autoblogwriter-cli"
-cp SKILL.md "$HOME/.codex/skills/autoblogwriter-cli/SKILL.md"
-```
-
-Then restart Codex.
