@@ -8,7 +8,7 @@ Standalone Codex/agent skill for the AutoBlogWriter CLI.
 
 ## Agent Skill
 
-If you're using agent workflows, see [SKILL.md](https://github.com/auto-blog-writer-app/autoblogwriter-skill) for the optimized command contract and usage guidance.
+If you're using agent workflows, see [SKILL.md](./SKILL.md) for the optimized command contract and usage guidance.
 
 Install the hosted skill:
 
